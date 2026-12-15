@@ -1,4 +1,7 @@
 <img width="2172" height="724" alt="Neon AI Brain and Circuitry Banner" src="https://github.com/user-attachments/assets/3709c3b4-1f27-4d9b-8189-9170c1445444" />
+<p align="center">
+  <img src="./profile-banner.png" alt="Aswin S. - AI and Machine Learning" width="100%">
+</p>
 # Hi, I'm Aswin S. 👋
 
 ### Aspiring AI/ML Engineer & Data Scientist
