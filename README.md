@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="./profile-banner.png" alt="Neon AI Brain and Circuitry Banner" src="https://github.com/user-attachments/assets/b3de7d27-341a-4afb-9b72-9c12bae2bfcb" width="100%">
+  <img src="./profile-banner.png" src="https://github.com/user-attachments/assets/b3de7d27-341a-4afb-9b72-9c12bae2bfcb" width="100%">
 </p>
 # Hi, I'm Aswin S. 👋
 
